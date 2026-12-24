@@ -2,6 +2,8 @@
 'use strict';
 /**
  * Whitespace Squeezer — fastest Node 22 whitespace normalizer.
+ * Revision: strategy thresholds are documented beside the sampler so
+ * the measured cross-over points stay auditable.
  *
  * Interface (exactly as briefed):
  *   node main.js <path-to-utf8-text-file>
